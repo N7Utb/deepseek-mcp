@@ -1,0 +1,54 @@
+{
+  "name": "deepseek-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that spawns a DeepSeek-backed Claude Code sub-session as a tool. Lets an upper Claude Code delegate work to a sub-agent running on DeepSeek's Anthropic-compatible endpoint.",
+  "type": "module",
+  "bin": {
+    "deepseek-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "claude-code",
+    "deepseek",
+    "deepseek-v4",
+    "agent",
+    "subagent",
+    "llm",
+    "anthropic"
+  ],
+  "author": "N7Utb (https://github.com/N7Utb)",
+  "license": "MIT",
+  "homepage": "https://github.com/N7Utb/deepseek-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/N7Utb/deepseek-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/N7Utb/deepseek-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Env files (may contain DEEPSEEK_API_KEY / ANTHROPIC_AUTH_TOKEN)
+.env
+.env.*
+!.env.example
+
+# Claude Code / MCP configs that can carry secrets in their `env` field
+.mcp.json
+.claude/settings.local.json
+
+# Misc credentials
+*.pem
+*.key
